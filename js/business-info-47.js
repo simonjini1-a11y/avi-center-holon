@@ -1,7 +1,7 @@
 // מקור אמת יחיד לנתוני העסק — לעדכן כאן בלבד כשמשתנה
 window.BUSINESS_INFO = {
-  reviewCount: 125,
-  rating: 4.8,
+  reviewCount: 131,
+  rating: 4.9,
   ratingStars: "★★★★★"
 };
 
